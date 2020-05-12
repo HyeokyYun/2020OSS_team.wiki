@@ -16,3 +16,7 @@
 
 05.09.2020
 1. Add searchName function.
+
+05.11.2020
+1. Fix score.c
+2. Add getGrade(float avg);
