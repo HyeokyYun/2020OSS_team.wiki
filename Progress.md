@@ -20,3 +20,7 @@
 05.11.2020
 1. Fix score.c
 2. Add getGrade(float avg);
+
+05.13.2020
+1. Fix list.c
+2. Add rank function
