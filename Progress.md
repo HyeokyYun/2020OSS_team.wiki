@@ -24,3 +24,8 @@
 05.13.2020
 1. Fix list.c
 2. Add rank function
+
+05.14.2020
+1. Add sorting function.
+2. Add DeleteAll function.
+3. Upload result images.
